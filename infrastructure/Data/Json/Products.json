@@ -1,0 +1,47 @@
+[
+    {
+        "id": "p1",
+        "productName": "Kanelbulle",
+        "pricePerPiece": 12.50,
+        "weight": 95,
+        "quantityInPackage": 12,
+        "bestBeforeDate": "2026-05-18",
+        "manufacturingDate": "2026-05-11"
+    },
+    {
+        "id": "p2",
+        "productName": "Vaniljbulle",
+        "pricePerPiece": 13.00,
+        "weight": 100,
+        "quantityInPackage": 12,
+        "bestBeforeDate": "2026-05-18",
+        "manufacturingDate": "2026-05-11"
+    },
+    {
+        "id": "p3",
+        "productName": "Surdegsbröd",
+        "pricePerPiece": 34.90,
+        "weight": 650,
+        "quantityInPackage": 6,
+        "bestBeforeDate": "2026-05-15",
+        "manufacturingDate": "2026-05-11"
+    },
+    {
+        "id": "p4",
+        "productName": "Rågbröd",
+        "pricePerPiece": 29.90,
+        "weight": 600,
+        "quantityInPackage": 6,
+        "bestBeforeDate": "2026-05-15",
+        "manufacturingDate": "2026-05-11"
+    },
+    {
+        "id": "p5",
+        "productName": "Semla 2-pack",
+        "pricePerPiece": 42.00,
+        "weight": 260,
+        "quantityInPackage": 2,
+        "bestBeforeDate": "2026-05-13",
+        "manufacturingDate": "2026-05-11"
+    }
+]

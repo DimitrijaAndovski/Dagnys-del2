@@ -1,0 +1,29 @@
+[
+    {
+        "id": "c1",
+        "storeName": "ICA Nära Hamnen",
+        "phone": "0418-123456",
+        "email": "inkop@icanarahamnen.se",
+        "contactPerson": "Anna Lindgren",
+        "deliveryAddress": "Hamngatan 12, 261 31 Landskrona",
+        "invoiceAddress": "Box 101, 261 22 Landskrona"
+    },
+    {
+        "id": "c2",
+        "storeName": "Coop Centrum Landskrona",
+        "phone": "0418-654321",
+        "email": "bestallning@coopcentrum.se",
+        "contactPerson": "Johan Persson",
+        "deliveryAddress": "Östergatan 45, 261 34 Landskrona",
+        "invoiceAddress": "Östergatan 45, 261 34 Landskrona"
+    },
+    {
+        "id": "c3",
+        "storeName": "Hemköp Stationsbutiken",
+        "phone": "040-112233",
+        "email": "inkop@hemkopstation.se",
+        "contactPerson": "Sara Nilsson",
+        "deliveryAddress": "Stationsgatan 8, 211 20 Malmö",
+        "invoiceAddress": "Box 88, 211 20 Malmö"
+    }
+]
